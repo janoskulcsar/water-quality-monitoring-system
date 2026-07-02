@@ -1,0 +1,4 @@
+timestamp,ph,turbidity_NTU,conductivity_uS_cm,status
+2026-06-22T19:55:01,7.83,0.0,34,POTABLE
+2026-06-22T19:55:02,7.85,0.0,34,POTABLE
+2026-06-22T19:55:03,7.87,0.0,34,POTABLE
